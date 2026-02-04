@@ -1,0 +1,1484 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cirugía Plástica de Excelencia</title>
+    <link rel="icon" href="images/favicon-festetic.png" type="image/png" />
+    <link rel="stylesheet" href="css/menu.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/modal.css" />
+  </head>
+  <body>
+    <!-- Header/Menu Component -->
+    <header class="header">
+      <nav
+        class="nav-container"
+        role="navigation"
+        aria-label="Navegación principal"
+      >
+        <a href="index.html" class="logo" aria-label="Festetic - Inicio">
+          <div class="logo-icon">
+            <img
+              src="images/logo.svg"
+              alt="Logo Festetic"
+              style="height: 60px; width: auto"
+            />
+          </div>
+        </a>
+
+        <ul class="nav-menu" id="navMenu">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link" aria-label="Inicio">Inicio</a>
+          </li>
+          <li class="nav-item dropdown">
+            <div>
+              <a href="servicios.html" class="nav-link" aria-label="Servicios"
+                >Servicios</a
+              >
+              <button class="dropdown-toggle-btn" aria-label="Mostrar submenú">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </div>
+            <ul class="dropdown-menu">
+              <li class="dropdown-header">Servicios Complementarios</li>
+              <li>
+                <a
+                  href="servicios/camara-hiperbarica.html"
+                  class="dropdown-item"
+                  >Cámara Hiperbárica</a
+                >
+              </li>
+              <li>
+                <a href="servicios/casa-recuperacion.html" class="dropdown-item"
+                  >Casa de Recuperación</a
+                >
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="nosotros.html" class="nav-link" aria-label="Sobre Nosotros"
+              >Nosotros</a
+            >
+          </li>
+          <li class="nav-item">
+            <a href="blog.html" class="nav-link" aria-label="Blog">Blog</a>
+          </li>
+          <li class="nav-item">
+            <a href="contacto.html" class="nav-link" aria-label="Contacto"
+              >Contacto</a
+            >
+          </li>
+          <li class="nav-item nav-actions">
+            <a
+              href="tienda.html"
+              class="btn-tienda"
+              aria-label="Ir a la tienda"
+            >
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path
+                  d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+                ></path>
+              </svg>
+              Tienda
+            </a>
+            <a
+              href="#"
+              class="btn-appointment open-consultation-modal"
+              aria-label="Agendar cita"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="white">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"
+                />
+              </svg>
+              Agendar Cita
+            </a>
+          </li>
+        </ul>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Menú de navegación"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </header>
+    <section class="hero-portada">
+      <div class="hero-diagonal-bg" aria-hidden="true">
+        <div class="diagonal-strip">
+          <div
+            class="strip-image"
+            style="background-image: url(&quot;images/header-bg-1.png&quot;)"
+          ></div>
+        </div>
+        <div class="diagonal-strip">
+          <div
+            class="strip-image"
+            style="background-image: url(&quot;images/header-bg-2.png&quot;)"
+          ></div>
+        </div>
+        <div class="diagonal-strip">
+          <div
+            class="strip-image"
+            style="background-image: url(&quot;images/header-bg-3.png&quot;)"
+          ></div>
+        </div>
+        <div class="diagonal-strip">
+          <div
+            class="strip-image"
+            style="background-image: url(&quot;images/header-bg-4.png&quot;)"
+          ></div>
+        </div>
+        <div class="diagonal-strip">
+          <div
+            class="strip-image"
+            style="background-image: url(&quot;images/header-bg-5.png&quot;)"
+          ></div>
+        </div>
+        <div class="diagonal-strip">
+          <div
+            class="strip-image"
+            style="background-image: url(&quot;images/header-bg-6.png&quot;)"
+          ></div>
+        </div>
+        <div class="diagonal-overlay"></div>
+      </div>
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="hero-badge-icon">✓</span>
+            Cirujano Plástico Certificado
+          </div>
+
+          <h1 class="hero-title">
+            Transforma Tu Vida con
+            <span class="hero-title-highlight"
+              >Cirugía Plástica de Excelencia</span
+            >
+          </h1>
+
+          <p class="hero-description">
+            Especialistas certificados internacionalmente en cirugía plástica,
+            estética, tricología y tratamiento de nutrición y obesidad. Más de
+            15 años de trayectoria transformando vidas con resultados naturales,
+            tecnología de vanguardia y los más altos estándares de seguridad y
+            profesionalismo.
+          </p>
+
+          <div class="hero-features">
+            <div class="hero-feature-item">
+              <span class="hero-feature-icon">
+                <svg viewBox="0 0 24 24">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+              Certificación Comprobada
+            </div>
+            <div class="hero-feature-item">
+              <span class="hero-feature-icon">
+                <svg viewBox="0 0 24 24">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+              Resultados Naturales
+            </div>
+            <div class="hero-feature-item">
+              <span class="hero-feature-icon">
+                <svg viewBox="0 0 24 24">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+              Tecnología Avanzada
+            </div>
+          </div>
+
+          <div class="hero-cta-group">
+            <!-- WhatsApp -->
+            <a
+              href="#"
+              class="hero-cta-primary open-consultation-modal"
+              aria-label="Agendar consulta gratuita con cirujano plástico especialista"
+            >
+              Agenda tu Consulta Ahora
+              <svg viewBox="0 0 24 24">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+
+            <!-- Llamada -->
+            <a
+              href="tel:+593988363938"
+              class="hero-cta-secondary"
+              aria-label="Contactar clínica de cirugía plástica"
+            >
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                ></path>
+              </svg>
+              Llamar Ahora
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image-container">
+          <div class="hero-trust-badge">
+            <div class="hero-trust-badge-text">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"
+                />
+              </svg>
+              Certificado
+            </div>
+          </div>
+
+          <div class="hero-image-wrapper">
+            <img
+              src="images/banner-home.jpg"
+              alt="Cirujano plástico certificado especialista en procedimientos estéticos y reconstructivos con más de 15 años de experiencia"
+              loading="eager"
+            />
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stats-number">3,500+</div>
+            <div class="hero-stats-label">Cirugías Exitosas</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="servicios-section">
+      <div class="servicios-container">
+        <header class="servicios-header">
+          <span class="servicios-subtitle"
+            >Cirugía plástica más popular en Riobamba</span
+          >
+          <h2 class="servicios-title">Descubre Nuestros Servicios</h2>
+          <p class="servicios-description">
+            Descubre los servicios de F Esthétique: lipoescultura, rinoplastia
+            ultrasónica, perfilamiento facial láser e implantes capilares con
+            células madre. Resultados naturales y seguros.
+          </p>
+        </header>
+
+        <div class="services-carousel-wrapper">
+          <button
+            class="carousel-btn prev"
+            id="servicePrevBtn"
+            aria-label="Servicio anterior"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <div class="services-track-container">
+            <div class="services-track" id="servicesTrack">
+              <!-- Servicio 1: Rinoplastia -->
+              <article class="servicio-card">
+                <div class="servicio-image-wrapper">
+                  <img
+                    src="images/rinoplastia.jpg"
+                    alt="Rinoplastia en Riobamba"
+                    class="servicio-image"
+                    loading="lazy"
+                  />
+                  <span class="servicio-badge">Popular</span>
+                </div>
+                <div class="servicio-content">
+                  <h3 class="servicio-name">Rinoplastia Ultrasónica</h3>
+                  <p class="servicio-text">
+                    Modela y perfila la nariz con tecnología Piezo Ultrasónica,
+                    sin dolor ni moretones.
+                  </p>
+                  <a
+                    href="servicios.html#rinoplastia-ultrasonica"
+                    class="servicio-cta"
+                    aria-label="Más información"
+                  >
+                    <span>Más Información</span>
+                    <svg viewBox="0 0 24 24">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </article>
+
+              <!-- Servicio 2: Aumento de Senos -->
+              <article class="servicio-card">
+                <div class="servicio-image-wrapper">
+                  <img
+                    src="images/INICIO-aumento-senos.jpg"
+                    alt="Aumento de senos en Riobamba"
+                    class="servicio-image"
+                    loading="lazy"
+                  />
+                  <span class="servicio-badge">Destacado</span>
+                </div>
+                <div class="servicio-content">
+                  <h3 class="servicio-name">Aumento de Senos</h3>
+                  <p class="servicio-text">
+                    Realza tu busto con implantes seguros y un resultado
+                    natural.
+                  </p>
+                  <a
+                    href="servicios.html"
+                    class="servicio-cta"
+                    aria-label="Más información"
+                  >
+                    <span>Más Información</span>
+                    <svg viewBox="0 0 24 24">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </article>
+
+              <!-- Servicio 3: Abdominoplastia -->
+              <article class="servicio-card">
+                <div class="servicio-image-wrapper">
+                  <img
+                    src="images/INICIO-abdominoplastia.jpg"
+                    alt="Abdominoplastia en Riobamba"
+                    class="servicio-image"
+                    loading="lazy"
+                  />
+                  <span class="servicio-badge">Recomendado</span>
+                </div>
+                <div class="servicio-content">
+                  <h3 class="servicio-name">Lipo Abdominoplastia</h3>
+                  <p class="servicio-text">
+                    Elimina exceso de piel y grasa abdominal. Logra un abdomen
+                    plano y firme.
+                  </p>
+                  <a
+                    href="servicios.html#lipo-abdominoplastia"
+                    class="servicio-cta"
+                    aria-label="Más información"
+                  >
+                    <span>Más Información</span>
+                    <svg viewBox="0 0 24 24">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </article>
+
+              <!-- Servicio 4: Mini Lipo láser -->
+              <article class="servicio-card">
+                <div class="servicio-image-wrapper">
+                  <img
+                    src="images/INICIO-lipoescultura.jpg"
+                    alt="Lipoescultura en Riobamba"
+                    class="servicio-image"
+                    loading="lazy"
+                  />
+                  <span class="servicio-badge">Popular</span>
+                </div>
+                <div class="servicio-content">
+                  <h3 class="servicio-name">Mini Lipo láser</h3>
+                  <p class="servicio-text">
+                    Procedimiento ambulatorio mínimamente invasivo y
+                    recuperación inmediata.
+                  </p>
+                  <a
+                    href="servicios.html#mini-lipo-laser"
+                    class="servicio-cta"
+                    aria-label="Más información"
+                  >
+                    <span>Más Información</span>
+                    <svg viewBox="0 0 24 24">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </article>
+
+              <!-- Servicio 5: Implante Capilar -->
+              <article class="servicio-card">
+                <div class="servicio-image-wrapper">
+                  <img
+                    src="images/INICIO-implante-capilar.jpg"
+                    alt="Implante Capilar"
+                    class="servicio-image"
+                    loading="lazy"
+                  />
+                  <span class="servicio-badge">Especialidad</span>
+                </div>
+                <div class="servicio-content">
+                  <h3 class="servicio-name">Implante Capilar</h3>
+                  <p class="servicio-text">
+                    Recupera cabello de manera segura con células madre.
+                  </p>
+                  <a
+                    href="servicios.html#implante-capilar"
+                    class="servicio-cta"
+                    aria-label="Más información"
+                  >
+                    <span>Más Información</span>
+                    <svg viewBox="0 0 24 24">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </article>
+
+              <!-- Servicio 6: Perfilamiento -->
+              <article class="servicio-card">
+                <div class="servicio-image-wrapper">
+                  <img
+                    src="images/rejuvenecimiento-facial.jpg"
+                    alt="Perfilamiento Facial"
+                    class="servicio-image"
+                    loading="lazy"
+                  />
+                  <span class="servicio-badge">Integral</span>
+                </div>
+                <div class="servicio-content">
+                  <h3 class="servicio-name">Perfilamiento Facial</h3>
+                  <p class="servicio-text">
+                    Elimina grasa en papada y mejillas para un rostro perfilado.
+                  </p>
+                  <a
+                    href="servicios.html#perfilamiento-facial"
+                    class="servicio-cta"
+                    aria-label="Más información"
+                  >
+                    <span>Más Información</span>
+                    <svg viewBox="0 0 24 24">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </article>
+
+              <!-- Servicio 7: Cámara Hiperbárica (Nuevo) -->
+              <article class="servicio-card">
+                <div class="servicio-image-wrapper">
+                  <img
+                    src="images/SERVICIOS-Cámara-Hiperbárica.jpeg"
+                    alt="Cámara Hiperbárica"
+                    class="servicio-image"
+                    loading="lazy"
+                    onerror="
+                      this.src =
+                        'https://placehold.co/600x400/e2e8f0/467ff7?text=Hiperbarica'
+                    "
+                  />
+                  <span class="servicio-badge">Tecnología</span>
+                </div>
+                <div class="servicio-content">
+                  <h3 class="servicio-name">Cámara Hiperbárica</h3>
+                  <p class="servicio-text">
+                    Acelera tu recuperación y oxigena tus células con tecnología
+                    avanzada.
+                  </p>
+                  <a
+                    href="servicios/camara-hiperbarica.html"
+                    class="servicio-cta"
+                    aria-label="Más información sobre Cámara Hiperbárica"
+                  >
+                    <span>Más Información</span>
+                    <svg viewBox="0 0 24 24">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </article>
+
+              <!-- Servicio 8: Casa de Recuperación (Nuevo) -->
+              <article class="servicio-card">
+                <div class="servicio-image-wrapper">
+                  <img
+                    src="https://images.unsplash.com/photo-1512678080530-7760d81faba6?auto=format&fit=crop&w=1000&q=80"
+                    alt="Casa de Recuperación"
+                    class="servicio-image"
+                    loading="lazy"
+                    onerror="
+                      this.src =
+                        'https://placehold.co/600x400/fff0f5/d84575?text=Casa+Recuperacion'
+                    "
+                  />
+                  <span class="servicio-badge">Exclusivo</span>
+                </div>
+                <div class="servicio-content">
+                  <h3 class="servicio-name">Casa de Recuperación</h3>
+                  <p class="servicio-text">
+                    Atención 24/7 y confort para tu postoperatorio.
+                  </p>
+                  <a
+                    href="servicios/casa-recuperacion.html"
+                    class="servicio-cta"
+                    aria-label="Más información sobre Casa de Recuperación"
+                  >
+                    <span>Más Información</span>
+                    <svg viewBox="0 0 24 24">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <button
+            class="carousel-btn next"
+            id="serviceNextBtn"
+            aria-label="Servicio siguiente"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <div class="servicios-footer">
+          <a
+            href="servicios.html"
+            class="servicios-footer-cta"
+            aria-label="Ver todos los servicios de cirugía plástica en Riobamba"
+          >
+            Ver Todos los Servicios
+            <svg viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cirugia-plastica-section">
+      <div class="cirugia-container">
+        <div class="cirugia-header">
+          <h2>Excelencia en Cirugía Plástica y Estética</h2>
+          <p>
+            Transformamos vidas a través de procedimientos quirúrgicos avanzados
+            con los más altos estándares de calidad, seguridad y resultados
+            naturales excepcionales
+          </p>
+        </div>
+
+        <div class="cirugia-content">
+          <div class="cirugia-doctor">
+            <img
+              src="images/INICIO-banner-doctor.png"
+              alt="Cirujano plástico especialista certificado en procedimientos estéticos y reconstructivos"
+              loading="lazy"
+            />
+            <div
+              class="experience-badge"
+              role="img"
+              aria-label="Más de 15 años de experiencia"
+            >
+              <strong>15+</strong>
+              <span>Años</span>
+            </div>
+          </div>
+
+          <div class="cirugia-features">
+            <article class="feature-item">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </div>
+              <div class="feature-content">
+                <h3>Experiencia y Conocimiento Especializado</h3>
+                <p>
+                  Cirujano plástico certificado con más de 15 años de
+                  experiencia en procedimientos estéticos y reconstructivos.
+                  Formación continua en las técnicas quirúrgicas más avanzadas e
+                  innovadoras del campo
+                </p>
+              </div>
+            </article>
+
+            <article class="feature-item">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </div>
+              <div class="feature-content">
+                <h3>Atención Personalizada e Integral</h3>
+                <p>
+                  Cada paciente recibe un plan de tratamiento único diseñado
+                  específicamente para sus necesidades. Acompañamiento completo
+                  desde la primera consulta hasta la recuperación postoperatoria
+                </p>
+              </div>
+            </article>
+
+            <article class="feature-item">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                  <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                  <line x1="15" y1="9" x2="15.01" y2="9"></line>
+                </svg>
+              </div>
+              <div class="feature-content">
+                <h3>Resultados Naturales y Armoniosos</h3>
+                <p>
+                  Filosofía de cirugía plástica conservadora que realza la
+                  belleza natural de cada paciente. Técnicas precisas que
+                  garantizan resultados estéticos naturales, armoniosos y
+                  duraderos
+                </p>
+              </div>
+            </article>
+
+            <article class="feature-item">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <div class="feature-content">
+                <h3>Seguridad y Comodidad Garantizada</h3>
+                <p>
+                  Instalaciones médicas modernas certificadas con tecnología de
+                  última generación. Protocolos de seguridad rigurosos y
+                  ambiente confortable para la tranquilidad total de nuestros
+                  pacientes
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="testimonios-section"
+      itemscope
+      itemtype="https://schema.org/LocalBusiness"
+    >
+      <div class="testimonios-container">
+        <header class="testimonios-header">
+          <span class="testimonios-subtitle"
+            >Historias Reales de Transformación</span
+          >
+          <h2 class="testimonios-title">Lo Que Dicen Nuestros Pacientes</h2>
+          <p class="testimonios-description">
+            Testimonios verificados de pacientes satisfechos que confiaron en
+            nuestra experiencia para transformar sus vidas
+          </p>
+        </header>
+
+        <div class="testimonios-slider-wrapper">
+          <div class="testimonios-slider">
+            <div class="testimonios-track" id="testimoniosTrack">
+              <!-- Testimonio 1 -->
+              <div class="testimonio-slide">
+                <article class="testimonio-card">
+                  <div class="testimonio-video-container">
+                    <iframe
+                      class="testimonio-video"
+                      src="https://www.instagram.com/reel/DMqShnnta_S/embed"
+                      frameborder="0"
+                      allowfullscreen
+                    ></iframe>
+                  </div>
+                  <div class="testimonio-content">
+                    <blockquote class="testimonio-text">
+                      "Estoy increíblemente feliz con los resultados de mi
+                      rinoplastia. El Dr. fue muy profesional, me explicó todo
+                      el proceso y el resultado es exactamente lo que esperaba.
+                      Mi autoestima ha mejorado muchísimo. ¡100% recomendado!"
+                    </blockquote>
+                    <div class="testimonio-author">
+                      <div class="testimonio-author-avatar">MG</div>
+                      <div class="testimonio-author-info">
+                        <div class="testimonio-author-name">María González</div>
+                        <div class="testimonio-author-procedure">
+                          Rinoplastia - Enero 2025
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Testimonio 2 -->
+              <div class="testimonio-slide">
+                <article class="testimonio-card">
+                  <div class="testimonio-video-container">
+                    <iframe
+                      class="testimonio-video"
+                      src="https://www.instagram.com/reel/DPEwmwrEX_y/embed"
+                      frameborder="0"
+                      allowfullscreen
+                    ></iframe>
+                  </div>
+                  <div class="testimonio-content">
+                    <blockquote class="testimonio-text">
+                      "Reducción de Peso SIN CIRUGÍA: una nueva alternativa para
+                      lucir como siempre has deseado. Gracias a Sofía Méndez por
+                      confiar en nosotros."
+                    </blockquote>
+                    <div class="testimonio-author">
+                      <div class="testimonio-author-avatar">SM</div>
+                      <div class="testimonio-author-info">
+                        <div class="testimonio-author-name">Sofía Méndez</div>
+                        <div class="testimonio-author-procedure">
+                          Reducción de Peso - Marzo 2025
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Testimonio 3 -->
+              <div class="testimonio-slide">
+                <article class="testimonio-card">
+                  <div class="testimonio-video-container">
+                    <iframe
+                      class="testimonio-video"
+                      src="https://www.instagram.com/reel/DHTmsYSxO7s/embed"
+                      frameborder="0"
+                      allowfullscreen
+                    ></iframe>
+                  </div>
+                  <div class="testimonio-content">
+                    <blockquote class="testimonio-text">
+                      "Mi lipoescultura superó todas mis expectativas. El doctor
+                      es un verdadero artista. Los resultados son naturales y mi
+                      figura luce espectacular."
+                    </blockquote>
+                    <div class="testimonio-author">
+                      <div class="testimonio-author-avatar">AL</div>
+                      <div class="testimonio-author-info">
+                        <div class="testimonio-author-name">Andrea López</div>
+                        <div class="testimonio-author-procedure">
+                          Lipoescultura - Noviembre 2024
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="slider-dots" id="sliderDots"></div>
+        </div>
+
+        <div class="testimonios-social-proof">
+          <div class="social-proof-stats">
+            <div class="social-proof-stat">
+              <div class="social-proof-number">98%</div>
+              <div class="social-proof-label">Pacientes Satisfechos</div>
+            </div>
+            <div class="social-proof-stat">
+              <div class="social-proof-number">3,500+</div>
+              <div class="social-proof-label">Cirugías Exitosas</div>
+            </div>
+            <div class="social-proof-stat">
+              <div class="social-proof-number">15+</div>
+              <div class="social-proof-label">Años de Experiencia</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <meta itemprop="name" content="Clínica de Cirugía Plástica Riobamba" />
+      <meta
+        itemprop="aggregateRating"
+        itemscope
+        itemtype="https://schema.org/AggregateRating"
+      />
+      <meta itemprop="ratingValue" content="5" />
+      <meta itemprop="reviewCount" content="150" />
+    </section>
+
+    <section
+      class="faq-section"
+      itemscope
+      itemtype="https://schema.org/FAQPage"
+    >
+      <div class="faq-container">
+        <header class="faq-header">
+          <div class="faq-badge">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+              <line x1="12" y1="17" x2="12.01" y2="17"></line>
+            </svg>
+            Preguntas Frecuentes
+          </div>
+          <h2 class="faq-title">Resolvemos Tus Dudas</h2>
+          <p class="faq-description">
+            Encuentra respuestas a las preguntas más comunes sobre nuestros
+            procedimientos de cirugía plástica en Riobamba
+          </p>
+        </header>
+
+        <div class="faq-list">
+          <!-- FAQ 1 -->
+          <article
+            class="faq-item"
+            itemscope
+            itemprop="mainEntity"
+            itemtype="https://schema.org/Question"
+          >
+            <button class="faq-question-button" aria-expanded="false">
+              <h3 class="faq-question-text" itemprop="name">
+                ¿Qué es la Lipo Abdominoplastia y cómo se realiza?
+              </h3>
+              <div class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+            </button>
+            <div class="faq-answer-wrapper">
+              <div
+                class="faq-answer"
+                itemscope
+                itemprop="acceptedAnswer"
+                itemtype="https://schema.org/Answer"
+              >
+                <div itemprop="text">
+                  <p>
+                    La Lipo Abdominoplastia es un procedimiento que combina
+                    liposucción y plicatura abdominal para eliminar exceso de
+                    grasa y piel flácida en el abdomen. Se realiza con técnicas
+                    avanzadas y anestesia controlada por especialistas
+                    certificados, garantizando resultados naturales y un
+                    contorno corporal estético. La recuperación promedio es de 2
+                    a 4 semanas, dependiendo del paciente.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- FAQ 2 -->
+          <article
+            class="faq-item"
+            itemscope
+            itemprop="mainEntity"
+            itemtype="https://schema.org/Question"
+          >
+            <button class="faq-question-button" aria-expanded="false">
+              <h3 class="faq-question-text" itemprop="name">
+                ¿Qué beneficios tiene la Mini Lipo láser con transferencia a
+                glúteos?
+              </h3>
+              <div class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+            </button>
+            <div class="faq-answer-wrapper">
+              <div
+                class="faq-answer"
+                itemscope
+                itemprop="acceptedAnswer"
+                itemtype="https://schema.org/Answer"
+              >
+                <div itemprop="text">
+                  <p>
+                    La Mini Lipo láser es un procedimiento mínimamente invasivo
+                    que permite eliminar grasa localizada de manera rápida y
+                    segura. La grasa extraída se puede transferir a los glúteos
+                    para mejorar el contorno y la forma corporal. Los beneficios
+                    incluyen recuperación rápida, mínima incomodidad y
+                    resultados naturales que realzan tu figura.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- FAQ 3 -->
+          <article
+            class="faq-item"
+            itemscope
+            itemprop="mainEntity"
+            itemtype="https://schema.org/Question"
+          >
+            <button class="faq-question-button" aria-expanded="false">
+              <h3 class="faq-question-text" itemprop="name">
+                ¿En qué consiste el Perfilamiento Facial Láser?
+              </h3>
+              <div class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+            </button>
+            <div class="faq-answer-wrapper">
+              <div
+                class="faq-answer"
+                itemscope
+                itemprop="acceptedAnswer"
+                itemtype="https://schema.org/Answer"
+              >
+                <div itemprop="text">
+                  <p>
+                    El Perfilamiento Facial Láser elimina el exceso de grasa en
+                    papada, cuello y mejillas, logrando un rostro más definido y
+                    armónico. Utilizamos tecnología láser de última generación
+                    para reducir inflamación y moretones, ofreciendo resultados
+                    naturales y seguros en poco tiempo. Este procedimiento es
+                    ideal para quienes desean mejorar su perfil facial sin
+                    cirugía invasiva.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- FAQ 4 -->
+          <article
+            class="faq-item"
+            itemscope
+            itemprop="mainEntity"
+            itemtype="https://schema.org/Question"
+          >
+            <button class="faq-question-button" aria-expanded="false">
+              <h3 class="faq-question-text" itemprop="name">
+                ¿Qué es la Rinoplastia Ultrasónica y por qué es diferente?
+              </h3>
+              <div class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+            </button>
+            <div class="faq-answer-wrapper">
+              <div
+                class="faq-answer"
+                itemscope
+                itemprop="acceptedAnswer"
+                itemtype="https://schema.org/Answer"
+              >
+                <div itemprop="text">
+                  <p>
+                    La Rinoplastia Piezo Ultrasónica es una técnica avanzada que
+                    permite remodelar la nariz con precisión, reduciendo dolor,
+                    moretones y tiempo de recuperación. Nuestros especialistas
+                    certificados aplican tecnología de vanguardia para obtener
+                    un perfil nasal armonioso y natural, garantizando seguridad
+                    y resultados estéticos de alta calidad.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- FAQ 5 -->
+          <article
+            class="faq-item"
+            itemscope
+            itemprop="mainEntity"
+            itemtype="https://schema.org/Question"
+          >
+            <button class="faq-question-button" aria-expanded="false">
+              <h3 class="faq-question-text" itemprop="name">
+                ¿Cómo funciona el Implante Capilar con Células Madre?
+              </h3>
+              <div class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+            </button>
+            <div class="faq-answer-wrapper">
+              <div
+                class="faq-answer"
+                itemscope
+                itemprop="acceptedAnswer"
+                itemtype="https://schema.org/Answer"
+              >
+                <div itemprop="text">
+                  <p>
+                    El Implante Capilar con Células Madre es un tratamiento
+                    innovador para recuperar cabello perdido de manera efectiva
+                    y segura. Basado en estudios europeos, estimula el
+                    crecimiento capilar natural y mejora la densidad del
+                    cabello. Es ideal para personas con pérdida parcial o
+                    avanzada de cabello que buscan resultados permanentes y
+                    naturales.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- FAQ 6 -->
+          <article
+            class="faq-item"
+            itemscope
+            itemprop="mainEntity"
+            itemtype="https://schema.org/Question"
+          >
+            <button class="faq-question-button" aria-expanded="false">
+              <h3 class="faq-question-text" itemprop="name">
+                ¿F Esthétique garantiza la seguridad en todos los
+                procedimientos?
+              </h3>
+              <div class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+            </button>
+            <div class="faq-answer-wrapper">
+              <div
+                class="faq-answer"
+                itemscope
+                itemprop="acceptedAnswer"
+                itemtype="https://schema.org/Answer"
+              >
+                <div itemprop="text">
+                  <p>
+                    Sí. Todos los procedimientos en F Esthétique se realizan
+                    bajo los más altos estándares de seguridad médica, con
+                    especialistas certificados y tecnología avanzada. Además,
+                    cada paciente recibe una evaluación preoperatoria completa
+                    para asegurar resultados óptimos y minimizar riesgos.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- FAQ 7 -->
+          <article
+            class="faq-item"
+            itemscope
+            itemprop="mainEntity"
+            itemtype="https://schema.org/Question"
+          >
+            <button class="faq-question-button" aria-expanded="false">
+              <h3 class="faq-question-text" itemprop="name">
+                ¿Cuánto tiempo dura la recuperación después de una cirugía
+                estética?
+              </h3>
+              <div class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+            </button>
+            <div class="faq-answer-wrapper">
+              <div
+                class="faq-answer"
+                itemscope
+                itemprop="acceptedAnswer"
+                itemtype="https://schema.org/Answer"
+              >
+                <div itemprop="text">
+                  <p>
+                    La recuperación depende del procedimiento y del estado de
+                    cada paciente. Por ejemplo, una Lipo Abdominoplastia puede
+                    requerir 2 a 4 semanas, mientras que la Rinoplastia
+                    Ultrasónica suele tener una recuperación de 1 a 2 semanas
+                    para actividades normales. Todos los procedimientos incluyen
+                    seguimiento postoperatorio para garantizar resultados
+                    seguros y naturales.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Component -->
+    <footer class="footer-section">
+      <div class="footer-container">
+        <h2 class="footer-title">Nuestras Instalaciones</h2>
+
+        <div class="installations-grid">
+          <div class="installation-card">
+            <div class="installation-icon">
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <h3 class="installation-name">Matriz Riobamba</h3>
+            <p class="installation-description">
+              Jacinto Gonzales y Los Olivos esquina.
+            </p>
+            <div class="footer-map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.169796016641!2d-78.65349642526315!3d-1.6469641983377778!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d307f611689b1b%3A0x633187a553956272!2sJacinto%20Gonzalez%20%26%20Av.%20Los%20Olivos%2C%20Riobamba!5e0!3m2!1ses!2sec!4v1706990000000!5m2!1ses!2sec"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Ubicación Riobamba"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="installation-card">
+            <div class="installation-icon">
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <h3 class="installation-name">Sucursal Quito</h3>
+            <p class="installation-description">
+              Manuel Lasso N32-48 y Nueva Orleans, Diagonal a la Empresa
+              Eléctrica.
+            </p>
+            <div class="footer-map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.796387606013!2d-78.48425!3d-0.18780!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zTWFudWVsIExhc3NvIE4zMi00OCwgUXVpdG8!5e0!3m2!1ses!2sec!4v1620000000000!5m2!1ses!2sec"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Ubicación Quito"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="installation-card">
+            <div class="installation-icon">
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <h3 class="installation-name">Sucursal Ambato</h3>
+            <p class="installation-description">Av. Guaytambos y Aguacates.</p>
+            <div class="footer-map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.2678853684!2d-78.6366601!3d-1.2443425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d381a5f606ca5d%3A0x2a16c749969013c7!2sAv%20Guaytambos%20%26%20Aguacates%2C%20Ampato!5e0!3m2!1ses!2sec!4v1706990100000!5m2!1ses!2sec"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Ubicación Ambato"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info">
+          <div class="contact-grid">
+            <div class="contact-item">
+              <div class="contact-icon-wrapper">
+                <svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                  ></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-label">Ubicación</div>
+              <div class="contact-details">
+                <b>Riobamba:</b> Jacinto Gonzales y Los Olivos esquina <br />
+                <b>Quito:</b> Manuel Lasso N32-48 y Nueva Orleans<br />
+                <b>Ambato:</b> Av. Guaytambos y Aguacates
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-wrapper">
+                <svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  ></path>
+                </svg>
+              </div>
+              <div class="contact-label">Celular</div>
+              <div class="contact-details">
+                <a
+                  href="https://wa.me/593988363938?text=Hola,%20quisiera%20m%C3%A1s%20informaci%C3%B3n"
+                  target="_blank"
+                  aria-label="Contactar por WhatsApp"
+                  >+593 98 836 3938</a
+                >
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-wrapper">
+                <svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <path
+                    d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-3.92 7.94"
+                  ></path>
+                </svg>
+              </div>
+              <div class="contact-label">Redes Sociales</div>
+              <div class="social-links">
+                <a
+                  href="https://www.instagram.com/clinicafesthetique?igsh=MWxidWVtbGZnb29jNA=="
+                  class="social-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visitar Instagram"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect
+                      x="2"
+                      y="2"
+                      width="20"
+                      height="20"
+                      rx="5"
+                      ry="5"
+                    ></rect>
+                    <path
+                      d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                    ></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </a>
+                <a
+                  href="https://www.facebook.com/FesteticEcuador?locale=es_LA"
+                  class="social-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visitar Facebook"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                    ></path>
+                  </svg>
+                </a>
+                <a
+                  href="https://wa.me/593988363938?text=Hola,%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n."
+                  class="social-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Contactar por WhatsApp"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                    ></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p class="copyright-text">
+          © 2025 Todos los derechos reservados. Desarrollado por
+          <a
+            href="https://wa.me/593982650929?text=Hola,%20Andy.%20Quiero%20un%20sitio%20web%20para%20mi%20negocio."
+            class="developer-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GuambraWeb</a
+          >
+        </p>
+      </div>
+    </footer>
+    <!-- Modal de Consulta -->
+    <div class="modal-overlay" id="consultationModal">
+      <div class="modal-container">
+        <div class="modal-header">
+          <h3 class="modal-title">Agenda tu Consulta</h3>
+          <button class="modal-close" aria-label="Cerrar modal">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <div class="modal-body">
+          <form id="consultationForm">
+            <div class="modal-form-group">
+              <label class="modal-label" for="modalName"
+                >Nombre y Apellido <span>*</span></label
+              >
+              <input
+                type="text"
+                id="modalName"
+                class="modal-input"
+                placeholder="Ej: María Pérez"
+                required
+              />
+            </div>
+
+            <div class="modal-form-group">
+              <label class="modal-label" for="modalEmail"
+                >Correo Electrónico <span>*</span></label
+              >
+              <input
+                type="email"
+                id="modalEmail"
+                class="modal-input"
+                placeholder="ejemplo@correo.com"
+                required
+              />
+            </div>
+
+            <div class="modal-form-group">
+              <label class="modal-label" for="modalPhone"
+                >WhatsApp <span>*</span></label
+              >
+              <input
+                type="tel"
+                id="modalPhone"
+                class="modal-input"
+                placeholder="Ej: 0991234567"
+                required
+              />
+            </div>
+
+            <div class="modal-form-group">
+              <label class="modal-label" for="modalService"
+                >Servicio de Interés <span>*</span></label
+              >
+              <select id="modalService" class="modal-select" required>
+                <option value="">Selecciona un servicio</option>
+                <option value="Rinoplastia Ultrasónica">
+                  Rinoplastia Ultrasónica
+                </option>
+                <option value="Aumento de Senos">Aumento de Senos</option>
+                <option value="Lipo Abdominoplastia">
+                  Lipo Abdominoplastia
+                </option>
+                <option value="Mini Lipo láser">Mini Lipo láser</option>
+                <option value="Implante Capilar">Implante Capilar</option>
+                <option value="Perfilamiento Facial">
+                  Perfilamiento Facial
+                </option>
+                <option value="Cámara Hiperbárica">Cámara Hiperbárica</option>
+                <option value="Casa de Recuperación">
+                  Casa de Recuperación
+                </option>
+                <option value="Otro">Otro</option>
+              </select>
+            </div>
+
+            <div class="modal-form-group">
+              <label class="modal-label" for="modalMessage">Mensaje</label>
+              <textarea
+                id="modalMessage"
+                class="modal-textarea"
+                placeholder="Cuéntanos tus dudas..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="modal-submit-btn">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                ></path>
+              </svg>
+              Enviar por WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/menu.js"></script>
+    <script src="js/index.js"></script>
+    <script src="js/modal.js"></script>
+  </body>
+</html>

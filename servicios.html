@@ -1,0 +1,789 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Cirugía Plástica y Estética Integral en Ecuador. Lipo Abdominoplastia, Mini Lipo Láser, Perfilamiento Facial, Rinoplastia Ultrasónica, Lifting Facial, Tratamiento Obesidad e Implante Capilar."
+    />
+    <meta
+      name="keywords"
+      content="cirugía plástica Ecuador, abdominoplastia, lifting facial, tratamiento obesidad, mini lipo láser, perfilamiento facial, rinoplastia ultrasónica, implante capilar"
+    />
+    <title>Servicios de Cirugía Plástica y Estética Integral - Ecuador</title>
+    <link rel="icon" href="images/favicon-festetic.png" type="image/png" />
+    <link rel="stylesheet" href="css/menu.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/servicios.css" />
+  </head>
+  <body>
+    <!-- Header/Menu Component -->
+    <header class="header">
+      <nav
+        class="nav-container"
+        role="navigation"
+        aria-label="Navegación principal"
+      >
+        <a href="index.html" class="logo" aria-label="Festetic - Inicio">
+          <div class="logo-icon">
+            <img
+              src="images/logo.svg"
+              alt="Logo Festetic"
+              style="height: 60px; width: auto"
+            />
+          </div>
+        </a>
+
+        <ul class="nav-menu" id="navMenu">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link" aria-label="Inicio">Inicio</a>
+          </li>
+          <li class="nav-item dropdown">
+            <div>
+              <a href="servicios.html" class="nav-link" aria-label="Servicios"
+                >Servicios</a
+              >
+              <button class="dropdown-toggle-btn" aria-label="Mostrar submenú">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </div>
+            <ul class="dropdown-menu">
+              <li class="dropdown-header">Servicios Complementarios</li>
+              <li>
+                <a
+                  href="servicios/camara-hiperbarica.html"
+                  class="dropdown-item"
+                  >Cámara Hiperbárica</a
+                >
+              </li>
+              <li>
+                <a href="servicios/casa-recuperacion.html" class="dropdown-item"
+                  >Casa de Recuperación</a
+                >
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="nosotros.html" class="nav-link" aria-label="Sobre Nosotros"
+              >Nosotros</a
+            >
+          </li>
+          <li class="nav-item">
+            <a href="blog.html" class="nav-link" aria-label="Blog">Blog</a>
+          </li>
+          <li class="nav-item">
+            <a href="contacto.html" class="nav-link" aria-label="Contacto"
+              >Contacto</a
+            >
+          </li>
+          <li class="nav-item nav-actions">
+            <a
+              href="tienda.html"
+              class="btn-tienda"
+              aria-label="Ir a la tienda"
+            >
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path
+                  d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+                ></path>
+              </svg>
+              Tienda
+            </a>
+            <a
+              href="https://wa.me/593988363938?text=Hola,%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20la%20Cl%C3%ADnica%20F%20Esthétique."
+              class="btn-appointment"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Agendar cita por WhatsApp"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="white">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"
+                />
+              </svg>
+              Agendar Cita
+            </a>
+          </li>
+        </ul>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Menú de navegación"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </header>
+    <section class="services-section">
+      <div class="section-header">
+        <h1 class="main-title">Nuestros Servicios de Cirugía Plástica</h1>
+        <p class="main-subtitle">
+          Transformamos vidas con tecnología de vanguardia y especialistas
+          certificados. Descubre nuestros tratamientos de cirugía plástica y
+          estética integral.
+        </p>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="search-container">
+        <input
+          type="text"
+          id="serviceSearch"
+          placeholder="Buscar servicio..."
+          aria-label="Buscar servicio"
+        />
+        <svg viewBox="0 0 24 24" class="search-icon">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </div>
+
+      <div class="nav-scroller-container">
+        <button
+          class="nav-arrow nav-arrow-left"
+          aria-label="Desplazar a la izquierda"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            fill="none"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+
+        <nav
+          class="navigation-buttons"
+          id="navButtons"
+          role="navigation"
+          aria-label="Navegación de servicios"
+        >
+          <a href="#lipo-abdominoplastia" class="nav-button">
+            <svg
+              viewBox="0 0 24 24"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+            </svg>
+            Lipo Abdominoplastia
+          </a>
+          <a href="#abdominoplastia" class="nav-button">
+            <svg
+              viewBox="0 0 24 24"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            </svg>
+            Abdominoplastia
+          </a>
+          <a href="#mini-lipo-laser" class="nav-button">
+            <svg
+              viewBox="0 0 24 24"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+            </svg>
+            Mini Lipo Láser
+          </a>
+          <a href="#lifting-facial" class="nav-button">
+            <svg
+              viewBox="0 0 24 24"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+              <line x1="9" y1="9" x2="9.01" y2="9"></line>
+              <line x1="15" y1="9" x2="15.01" y2="9"></line>
+            </svg>
+            Lifting Facial
+          </a>
+          <a href="#perfilamiento-facial" class="nav-button">
+            <svg
+              viewBox="0 0 24 24"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+            </svg>
+            Perfilamiento Facial
+          </a>
+          <a href="#rinoplastia-ultrasonica" class="nav-button">
+            <svg
+              viewBox="0 0 24 24"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+            </svg>
+            Rinoplastia Ultrasónica
+          </a>
+          <a href="#tratamiento-obesidad" class="nav-button">
+            <svg
+              viewBox="0 0 24 24"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"></path>
+              <line x1="16" y1="8" x2="2" y2="22"></line>
+              <line x1="17.5" y1="15" x2="9" y2="15"></line>
+            </svg>
+            Tratamiento Obesidad
+          </a>
+          <a href="#implante-capilar" class="nav-button">
+            <svg
+              viewBox="0 0 24 24"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+            </svg>
+            Implante Capilar
+          </a>
+        </nav>
+
+        <button
+          class="nav-arrow nav-arrow-right"
+          aria-label="Desplazar a la derecha"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            fill="none"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <div
+        id="noResultsMessage"
+        class="no-results-message"
+        style="display: none"
+      >
+        <div class="no-results-icon">
+          <svg
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            fill="none"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            <line x1="8" y1="11" x2="14" y2="11"></line>
+          </svg>
+        </div>
+        <h3>Servicio no encontrado</h3>
+        <p>
+          No encontramos resultados para tu búsqueda. Intenta con otros
+          términos.
+        </p>
+      </div>
+
+      <article id="lipo-abdominoplastia" class="service-card">
+        <div class="service-content">
+          <div class="service-info">
+            <div class="service-icon">
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Lipo Abdominoplastia Avanzada</h3>
+            <p class="service-description">
+              Recupera tu figura ideal con nuestra lipo abdominoplastia de
+              última generación. Este procedimiento combina liposucción de alta
+              definición con abdominoplastia para eliminar grasa localizada,
+              remover exceso de piel y tonificar la musculatura abdominal,
+              logrando un abdomen plano y definido.
+            </p>
+            <ul class="service-features">
+              <li>Eliminación de grasa abdominal persistente</li>
+              <li>Remoción de piel flácida o excedente</li>
+              <li>Reparación de diástasis de rectos abdominales</li>
+              <li>Resultados naturales y duraderos</li>
+            </ul>
+            <a
+              href="https://wa.me/593988363938?text=Hola,%20necesito%20agendar%20una%20cita%20para%20Lipo%20Abdominoplastia."
+              class="cta-button"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Agendar cita para Lipo Abdominoplastia"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                ></path>
+              </svg>
+              Agendar Cita
+            </a>
+          </div>
+          <div class="video-container">
+            <iframe
+              src="https://www.instagram.com/p/DL-hF5VR-D6/embed"
+              loading="lazy"
+              title="Video de Lipo Abdominoplastia"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </article>
+
+      <!-- Nuevo Servicio: Abdominoplastia Tradicional -->
+      <article id="abdominoplastia" class="service-card">
+        <div class="service-content">
+          <div class="service-info">
+            <div class="service-icon">
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Abdominoplastia Reconstructiva</h3>
+            <p class="service-description">
+              Procedimiento quirúrgico enfocado en eliminar el exceso de piel y
+              tensar los músculos de la pared abdominal. Ideal para pacientes
+              que han experimentado pérdida masiva de peso o después del
+              embarazo, devolviendo la firmeza y estructura al abdomen.
+            </p>
+            <ul class="service-features">
+              <li>Eliminación de piel sobrante (colgajo)</li>
+              <li>Tensado muscular abdominal profundo</li>
+              <li>Mejora significativa del contorno corporal</li>
+              <li>Corrección de hernias umbilicales si existen</li>
+            </ul>
+            <a
+              href="https://wa.me/593988363938?text=Hola,%20necesito%20agendar%20una%20cita%20para%20Abdominoplastia."
+              class="cta-button"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Agendar cita para Abdominoplastia"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                ></path>
+              </svg>
+              Agendar Cita
+            </a>
+          </div>
+          <div class="video-container">
+            <!-- Reutilizando video relevante o placeholder -->
+            <iframe
+              src="https://www.instagram.com/p/DL-hF5VR-D6/embed"
+              loading="lazy"
+              title="Video de Abdominoplastia"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </article>
+
+      <article id="mini-lipo-laser" class="service-card">
+        <div class="service-content">
+          <div class="service-info">
+            <div class="service-icon">
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="3"></circle>
+                <path
+                  d="M12 1v6m0 6v6m8.66-13.66l-4.24 4.24m-8.48 0L3.34 5.34M23 12h-6m-6 0H5m13.66 8.66l-4.24-4.24m-8.48 0l-4.24 4.24"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Mini Lipo Láser + Transferencia</h3>
+            <p class="service-description">
+              Esculpe tu figura con tecnología láser. Elimina grasa localizada y
+              transfiérela a los glúteos para una silueta curvilínea y natural.
+            </p>
+            <ul class="service-features">
+              <li>Tecnología láser precisa</li>
+              <li>Transferencia a glúteos</li>
+              <li>Mínimamente invasivo</li>
+              <li>Recuperación rápida</li>
+            </ul>
+            <a
+              href="https://wa.me/593988363938?text=Hola,%20necesito%20agendar%20una%20cita%20para%20Mini%20Lipo%20Láser."
+              class="cta-button"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Agendar cita para Mini Lipo Láser"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                ></path>
+              </svg>
+              Agendar Cita
+            </a>
+          </div>
+          <div class="video-container">
+            <iframe
+              src="https://www.instagram.com/p/C7DHbEWMa-i/embed"
+              loading="lazy"
+              title="Video de Mini Lipo Láser"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </article>
+
+      <!-- Nuevo Servicio: Lifting Facial -->
+      <article id="lifting-facial" class="service-card">
+        <div class="service-content">
+          <div class="service-info">
+            <div class="service-icon">
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                <line x1="15" y1="9" x2="15.01" y2="9"></line>
+              </svg>
+            </div>
+            <h3 class="service-title">Lifting Facial (Ritidectomía)</h3>
+            <p class="service-description">
+              Rejuvenecimiento facial integral que reposiciona los tejidos
+              profundos, elimina el exceso de piel y suaviza las arrugas.
+              Diseñado para ofrecer una apariencia más joven, fresca y
+              descansada, manteniendo la expresividad natural de tu rostro.
+            </p>
+            <ul class="service-features">
+              <li>Eliminación de flacidez facial y de cuello</li>
+              <li>Suavizado de surcos y arrugas profundas</li>
+              <li>Reposicionamiento de musculatura facial</li>
+              <li>Resultados duraderos y naturales</li>
+            </ul>
+            <a
+              href="https://wa.me/593988363938?text=Hola,%20necesito%20agendar%20una%20cita%20para%20Lifting%20Facial."
+              class="cta-button"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Agendar cita para Lifting Facial"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                ></path>
+              </svg>
+              Agendar Cita
+            </a>
+          </div>
+          <div class="video-container">
+            <!-- Reutilizando video de rejuvenecimiento facial como referencia -->
+            <iframe
+              src="https://www.instagram.com/p/C7jaRvKtx1o/embed"
+              loading="lazy"
+              title="Video de Lifting Facial"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </article>
+
+      <article id="perfilamiento-facial" class="service-card">
+        <div class="service-content">
+          <div class="service-info">
+            <div class="service-icon">
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="8" r="7"></circle>
+                <polyline
+                  points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"
+                ></polyline>
+              </svg>
+            </div>
+            <h3 class="service-title">Perfilamiento Facial Láser</h3>
+            <p class="service-description">
+              Realza tu belleza natural con nuestro perfilamiento facial láser.
+              Redefine contornos, elimina grasa localizada en papada y mejillas.
+            </p>
+            <ul class="service-features">
+              <li>Tecnología láser de última generación</li>
+              <li>Definición mandibular</li>
+              <li>Mínimamente invasivo</li>
+              <li>Estimulación de colágeno</li>
+            </ul>
+            <a
+              href="https://wa.me/593988363938?text=Hola,%20necesito%20agendar%20una%20cita%20para%20Perfilamiento%20Facial%20Láser."
+              class="cta-button"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Agendar cita para Perfilamiento Facial Láser"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                ></path>
+              </svg>
+              Agendar Cita
+            </a>
+          </div>
+          <div class="video-container">
+            <iframe
+              src="https://www.instagram.com/p/C7jaRvKtx1o/embed"
+              loading="lazy"
+              title="Video de Perfilamiento Facial Láser"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </article>
+
+      <article id="rinoplastia-ultrasonica" class="service-card">
+        <div class="service-content">
+          <div class="service-info">
+            <div class="service-icon">
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Rinoplastia Ultrasónica</h3>
+            <p class="service-description">
+              Logra la nariz de tus sueños con la técnica ultrasónica
+              piezoeléctrica. Remodelación precisa, menos dolor y recuperación
+              rápida.
+            </p>
+            <ul class="service-features">
+              <li>Tecnología ultrasónica avanzada</li>
+              <li>Menor inflamación</li>
+              <li>Precisión milimétrica</li>
+              <li>Resultados naturales</li>
+            </ul>
+            <a
+              href="https://wa.me/593988363938?text=Hola,%20necesito%20agendar%20una%20cita%20para%20Rinoplastia%20Ultrasónica."
+              class="cta-button"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Agendar cita para Rinoplastia Ultrasónica"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                ></path>
+              </svg>
+              Agendar Cita
+            </a>
+          </div>
+          <div class="video-container">
+            <iframe
+              src="https://www.instagram.com/p/DK5cjEJxJS-/embed"
+              loading="lazy"
+              title="Video de Rinoplastia Ultrasónica"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </article>
+
+      <!-- Nuevo Servicio: Tratamiento para la Obesidad -->
+      <article id="tratamiento-obesidad" class="service-card">
+        <div class="service-content">
+          <div class="service-info">
+            <div class="service-icon">
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"
+                ></path>
+                <line x1="16" y1="8" x2="2" y2="22"></line>
+                <line x1="17.5" y1="15" x2="9" y2="15"></line>
+              </svg>
+            </div>
+            <h3 class="service-title">Tratamiento Integral para la Obesidad</h3>
+            <p class="service-description">
+              Programa completo de control de peso y salud metabólica. Ofrecemos
+              soluciones personalizadas que pueden incluir procedimientos no
+              invasivos o quirúrgicos según cada caso, acompañados de guía
+              nutricional para asegurar resultados a largo plazo.
+            </p>
+            <ul class="service-features">
+              <li>Evaluación médica integral</li>
+              <li>Planes de reducción de peso personalizados</li>
+              <li>Mejora de la salud metabólica</li>
+              <li>Seguimiento continuo</li>
+            </ul>
+            <a
+              href="https://wa.me/593988363938?text=Hola,%20necesito%20agendar%20una%20cita%20para%20Tratamiento%20para%20la%20Obesidad."
+              class="cta-button"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Agendar cita para Tratamiento de Obesidad"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                ></path>
+              </svg>
+              Agendar Cita
+            </a>
+          </div>
+          <div class="video-container">
+            <!-- Usando el video de reducción de peso del testimonio -->
+            <iframe
+              src="https://www.instagram.com/reel/DPEwmwrEX_y/embed"
+              loading="lazy"
+              title="Video de Tratamiento de Obesidad"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </article>
+
+      <article id="implante-capilar" class="service-card">
+        <div class="service-content">
+          <div class="service-info">
+            <div class="service-icon">
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <h3 class="service-title">Implante Capilar con Células Madre</h3>
+            <p class="service-description">
+              Recupera tu cabello con la técnica más innovadora. Extracción FUE
+              con terapia regenerativa celular para mayor densidad y crecimiento
+              natural.
+            </p>
+            <ul class="service-features">
+              <li>Técnica FUE sin cicatrices</li>
+              <li>Terapia con células madre</li>
+              <li>Procedimiento ambulatorio</li>
+              <li>Resultados permanentes</li>
+            </ul>
+            <a
+              href="https://wa.me/593988363938?text=Hola,%20necesito%20agendar%20una%20cita%20para%20Implante%20Capilar."
+              class="cta-button"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Agendar cita para Implante Capilar"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                ></path>
+              </svg>
+              Agendar Cita
+            </a>
+          </div>
+          <div class="video-container">
+            <iframe
+              src="https://www.instagram.com/p/DLdCTGKRx4B/embed"
+              loading="lazy"
+              title="Video de Implante Capilar"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <button
+      class="scroll-to-top"
+      onclick="scrollToTop()"
+      aria-label="Volver al inicio"
+    >
+      <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+    <script src="js/menu.js"></script>
+    <script src="js/servicios.js"></script>
+  </body>
+</html>
