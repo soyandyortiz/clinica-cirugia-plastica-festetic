@@ -34,8 +34,105 @@ body {
   font-size: 20px;
   color: #4b5563;
   max-width: 800px;
-  margin: 0 auto;
+  margin: 0 auto 40px; /* Added margin for search separation */
   line-height: 1.6;
+}
+
+/* Search Bar (Copied from Servicios) */
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0px; /* Handled by container padding/margin */
+  position: relative;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#blogSearch {
+  width: 100%;
+  padding: 16px 48px 16px 24px;
+  border: 2px solid #e5e7eb;
+  border-radius: 50px;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  outline: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+#blogSearch:focus {
+  border-color: #467ff7;
+  box-shadow: 0 8px 24px rgba(70, 127, 247, 0.15);
+}
+
+.search-icon {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  stroke: #9ca3af;
+  fill: none;
+  stroke-width: 2;
+  pointer-events: none;
+  transition: stroke 0.3s ease;
+}
+
+#blogSearch:focus + .search-icon {
+  stroke: #467ff7;
+}
+
+/* No Results Message */
+.no-results-message {
+  text-align: center;
+  padding: 60px 20px;
+  background: #ffffff; /* Slightly different from page bg */
+  border-radius: 16px;
+  margin-bottom: 40px;
+  animation: fadeIn 0.4s ease-out;
+  border: 1px solid #e5e7eb;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.no-results-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 16px;
+  color: #9ca3af;
+  background: #f9fafb;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e5e7eb;
+}
+
+.no-results-icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+.no-results-message h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+.no-results-message p {
+  color: #6b7280;
+  font-size: 16px;
 }
 
 /* Blog Grid */

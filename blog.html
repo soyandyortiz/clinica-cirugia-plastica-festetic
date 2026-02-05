@@ -29,6 +29,8 @@
             <img
               src="images/logo.svg"
               alt="Logo Festetic"
+              width="2000"
+              height="654"
               style="height: 60px; width: auto"
             />
           </div>
@@ -147,18 +149,61 @@
         postoperatorios y las últimas tendencias en cirugía estética de la mano
         de nuestros expertos.
       </p>
+
+      <!-- Search Bar -->
+      <div class="search-container">
+        <input
+          type="text"
+          id="blogSearch"
+          placeholder="Buscar artículos..."
+          aria-label="Buscar artículos"
+        />
+        <svg viewBox="0 0 24 24" class="search-icon">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </div>
     </section>
 
     <!-- Blog Grid Content -->
     <div class="blog-container">
+      <!-- No Results Message -->
+      <div
+        id="noResultsMessage"
+        class="no-results-message"
+        style="display: none"
+      >
+        <div class="no-results-icon">
+          <svg
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            fill="none"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            <line x1="8" y1="11" x2="14" y2="11"></line>
+          </svg>
+        </div>
+        <h3>No encontramos artículos relacionados</h3>
+        <p>
+          Intenta buscar con otras palabras clave o explora todos nuestros
+          artículos.
+        </p>
+      </div>
+
       <div class="blog-grid">
         <!-- Post 1: Lipo Abdominoplastia -->
         <article class="article-card">
           <div class="article-image-wrapper">
             <img
-              src="images/BLOG-Lipo-Abdominoplastia.jpg"
-              alt="Lipo Abdominoplastia"
+              src="images/BLOG-Lipo-Abdominoplastia.webp"
+              alt="Resultados de Lipo Abdominoplastia antes y después, procedimiento combinado para contorno corporal"
               class="article-image"
+              width="7999"
+              height="5332"
               loading="lazy"
             />
           </div>
@@ -192,9 +237,11 @@
         <article class="article-card">
           <div class="article-image-wrapper">
             <img
-              src="images/BLOG-Mini-Lipo-Láser-con-Transferencia.jpg"
-              alt="Mini Lipo Láser"
+              src="images/BLOG-Mini-Lipo-Láser-con-Transferencia.webp"
+              alt="Mini Lipo Láser con Transferencia a glúteos, técnica de moldeado corporal precisa y segura"
               class="article-image"
+              width="5284"
+              height="3523"
               loading="lazy"
             />
           </div>
@@ -228,9 +275,11 @@
         <article class="article-card">
           <div class="article-image-wrapper">
             <img
-              src="images/BLOG-Perfilamiento-Facial.jpg"
-              alt="Perfilamiento Facial"
+              src="images/BLOG-Perfilamiento-Facial.webp"
+              alt="Procedimiento de Perfilamiento Facial para definir contornos y resaltar la belleza natural"
               class="article-image"
+              width="7900"
+              height="5267"
               loading="lazy"
             />
           </div>
@@ -263,9 +312,11 @@
         <article class="article-card">
           <div class="article-image-wrapper">
             <img
-              src="images/BLOG-Rinoplastia-Ultrasónica.jpg"
-              alt="Rinoplastia Ultrasónica"
+              src="images/BLOG-Rinoplastia-Ultrasónica.webp"
+              alt="Rinoplastia Ultrasónica, cirugía de nariz precisa con menor inflamación y recuperación rápida"
               class="article-image"
+              width="7999"
+              height="5333"
               loading="lazy"
             />
           </div>
@@ -299,9 +350,11 @@
         <article class="article-card">
           <div class="article-image-wrapper">
             <img
-              src="images/BLOG-MICROINJERTO-FOLICULAR.jpg"
-              alt="Implante Capilar"
+              src="images/BLOG-MICROINJERTO-FOLICULAR.webp"
+              alt="Microinjerto Folicular para implante capilar, solución definitiva para la pérdida de cabello"
               class="article-image"
+              width="7990"
+              height="5327"
               loading="lazy"
             />
           </div>
@@ -333,9 +386,11 @@
         <article class="article-card">
           <div class="article-image-wrapper">
             <img
-              src="images/BLOG-Abdominoplastia-Reconstructiva.jpg"
-              alt="Abdominoplastia Reconstructiva"
+              src="images/BLOG-Abdominoplastia-Reconstructiva.webp"
+              alt="Abdominoplastia Reconstructiva para restaurar la pared abdominal tras embarazo o pérdida de peso"
               class="article-image"
+              width="5284"
+              height="3523"
               loading="lazy"
             />
           </div>
@@ -372,9 +427,11 @@
           <div class="article-image-wrapper">
             <!-- Usando una imagen genérica o svg placeholder ya que la generación falló -->
             <img
-              src="images/BLOG-Lifting-Facial.jpg"
-              alt="Lifting Facial"
+              src="images/BLOG-Lifting-Facial.webp"
+              alt="Lifting Facial o Ritidectomía, rejuvenecimiento facial para tensar piel y músculos"
               class="article-image"
+              width="5652"
+              height="3768"
               loading="lazy"
             />
           </div>
@@ -411,6 +468,8 @@
               src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80"
               alt="Tratamiento Obesidad"
               class="article-image"
+              width="800"
+              height="533"
               loading="lazy"
             />
           </div>
@@ -657,7 +716,7 @@
         <p class="copyright-text">
           © 2025 Todos los derechos reservados. Desarrollado por
           <a
-            href="https://wa.me/593982650929?text=Hola,%20Andy.%20Quiero%20un%20sitio%20web%20para%20mi%20negocio."
+            href="https://guambraweb.vercel.app/"
             class="developer-link"
             target="_blank"
             rel="noopener noreferrer"

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /menu.html
+Disallow: /footer.html
+
+Sitemap: https://lipoesculturaecuador.com/sitemap.xml
+
