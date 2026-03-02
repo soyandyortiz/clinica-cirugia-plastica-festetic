@@ -25,10 +25,1004 @@
     <meta property="og:url" content="https://lipoesculturaecuador.com" />
     <meta property="og:type" content="website" />
     <link rel="icon" href="images/favicon-festetic.png" type="image/png" />
-    <link rel="stylesheet" href="css/menu.css" />
-    <link rel="stylesheet" href="css/footer.css" />
-    <link rel="stylesheet" href="css/index.css" />
-    <link rel="stylesheet" href="css/modal.css" />
+    <link
+      rel="preload"
+      as="image"
+      href="images/header-bg-2.webp"
+      fetchpriority="high"
+    />
+    <style id="critical-css">
+      .header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        transition: all 0.3s ease;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 2px 20px rgba(70, 127, 247, 0.1);
+        height: 100px;
+      }
+      body {
+        padding-top: 100px;
+      }
+      .nav-container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 0 24px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100%;
+      }
+      .logo {
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        height: 100%;
+        transform-origin: left;
+        transition: transform 0.3s ease;
+      }
+      .logo:hover {
+        transform: scale(1.05);
+      }
+      .logo-icon {
+        height: 80px;
+        width: auto;
+        display: flex;
+        align-items: center;
+      }
+      .logo-icon svg {
+        height: 100%;
+        width: auto;
+        max-width: 100%;
+      }
+      .nav-menu {
+        list-style: none;
+        display: flex;
+        gap: 8px;
+        margin: 0;
+        padding: 0;
+        align-items: center;
+      }
+      .nav-item {
+        position: relative;
+      }
+      .nav-link {
+        color: #1e293b;
+        text-decoration: none;
+        padding: 10px 18px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-weight: 500;
+        font-size: 15px;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+        height: 44px;
+      }
+      .nav-link:hover,
+      .nav-link.active {
+        color: #467ff7;
+        background: rgba(70, 127, 247, 0.08);
+      }
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .btn-appointment {
+        padding: 12px 24px;
+        background: linear-gradient(135deg, #467ff7 0%, #2563eb 100%);
+        color: white !important;
+        border: none;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 15px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        box-shadow: 0 4px 12px rgba(70, 127, 247, 0.3);
+        height: 44px;
+      }
+      .btn-appointment svg {
+        fill: white !important;
+      }
+      .btn-appointment:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(70, 127, 247, 0.4);
+      }
+      .btn-tienda {
+        padding: 12px 20px;
+        background: #ffffff;
+        color: #467ff7 !important;
+        border: 2px solid #467ff7;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 15px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        height: 44px;
+      }
+      .btn-tienda svg {
+        stroke: currentColor;
+        fill: none;
+      }
+      .btn-tienda:hover {
+        background: rgba(70, 127, 247, 0.05);
+        transform: translateY(-2px);
+      }
+      .menu-toggle {
+        display: none;
+        flex-direction: column;
+        gap: 6px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 8px;
+        z-index: 1001;
+      }
+      .menu-toggle span {
+        width: 28px;
+        height: 3px;
+        background: #467ff7;
+        border-radius: 3px;
+        transition: all 0.3s ease;
+      }
+      .menu-toggle.active span:nth-child(1) {
+        transform: rotate(45deg) translate(8px, 8px);
+      }
+      .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+      }
+      .menu-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(8px, -8px);
+      }
+      .nav-item.dropdown {
+        position: relative;
+        display: flex;
+        align-items: center;
+      }
+      .dropdown-toggle-btn {
+        display: none;
+        background: none;
+        border: none;
+        padding: 5px;
+        cursor: pointer;
+        color: #1e293b;
+      }
+      .dropdown-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background: white;
+        min-width: 220px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        border-radius: 12px;
+        padding: 10px 0;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(10px);
+        transition: all 0.3s ease;
+        z-index: 1000;
+        list-style: none;
+      }
+      .nav-item.dropdown:hover .dropdown-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+      .dropdown-header {
+        padding: 10px 20px;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        color: #64748b;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        border-bottom: 1px solid #e2e8f0;
+        margin-bottom: 5px;
+      }
+      .dropdown-item {
+        display: block;
+        padding: 10px 20px;
+        color: #1e293b;
+        text-decoration: none;
+        font-size: 15px;
+        transition: background 0.2s;
+      }
+      .dropdown-item:hover,
+      .dropdown-item.active {
+        background: rgba(70, 127, 247, 0.08);
+        color: #467ff7;
+      }
+      .nav-link.has-dropdown {
+        padding-right: 32px;
+      }
+      @media (max-width: 1024px) {
+        .header {
+          height: 70px;
+        }
+        body {
+          padding-top: 70px;
+        }
+        .menu-toggle {
+          display: flex;
+        }
+        .nav-menu {
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100vh;
+          background: rgba(255, 255, 255, 0.98);
+          backdrop-filter: blur(20px);
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          gap: 10px;
+          opacity: 0;
+          visibility: hidden;
+          transform: translateX(-100%);
+          transition: all 0.4s ease;
+        }
+        .nav-menu.active {
+          opacity: 1;
+          visibility: visible;
+          transform: translateX(0);
+        }
+        .nav-item {
+          width: 100%;
+          max-width: 400px;
+          text-align: center;
+        }
+        .nav-link {
+          padding: 16px 24px;
+          font-size: 18px;
+          justify-content: center;
+          width: 100%;
+        }
+        .nav-item.dropdown {
+          flex-direction: column;
+          width: 100%;
+        }
+        .nav-item.dropdown > div {
+          display: flex;
+          width: 100%;
+          justify-content: center;
+          align-items: center;
+          position: relative;
+        }
+        .dropdown-toggle-btn {
+          display: block;
+          position: absolute;
+          right: 20px;
+          top: 50%;
+          transform: translateY(-50%);
+          padding: 10px;
+          color: #467ff7;
+        }
+        .dropdown-toggle-btn svg {
+          transition: transform 0.3s ease;
+        }
+        .nav-item.dropdown.active .dropdown-toggle-btn svg {
+          transform: rotate(180deg);
+        }
+        .dropdown-menu {
+          position: static;
+          width: 100%;
+          box-shadow: none;
+          background: rgba(70, 127, 247, 0.03);
+          display: none;
+          opacity: 1;
+          visibility: visible;
+          transform: none;
+          padding: 0;
+        }
+        .nav-item.dropdown.active .dropdown-menu {
+          display: block;
+        }
+        .dropdown-item {
+          padding: 14px 40px;
+          text-align: center;
+          border-top: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        .dropdown-header {
+          display: none;
+        }
+        .nav-actions {
+          width: 100%;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 16px;
+          margin-top: 20px;
+        }
+        .btn-appointment,
+        .btn-tienda {
+          width: 80%;
+          justify-content: center;
+        }
+        .logo-icon {
+          height: 50px;
+        }
+      }
+      @media (max-width: 480px) {
+        .nav-container {
+          padding: 0 16px;
+        }
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+        text-rendering: optimizeSpeed;
+      }
+      /* Optimización de Renderizado para Secciones Pesadas */
+      .servicios-section,
+      .testimonios-section,
+      .faq-section,
+      .footer-section {
+        content-visibility: auto;
+        contain-intrinsic-size: 1px 1000px;
+      }
+      .hero-portada {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+        background: #1a4399;
+      }
+      .hero-diagonal-bg {
+        position: absolute;
+        top: 0;
+        left: -20%;
+        width: 140%;
+        height: 100%;
+        display: flex;
+        z-index: 0;
+      }
+      .diagonal-strip {
+        flex: 1;
+        height: 100%;
+        transform: skewX(-12deg);
+        border-right: 1px solid rgba(255, 255, 255, 0.15);
+        overflow: hidden;
+        position: relative;
+        transition: all 0.5s ease;
+      }
+      .diagonal-strip:hover {
+        flex: 1.5;
+        border-right-color: rgba(255, 255, 255, 0.4);
+        z-index: 5;
+      }
+      .strip-image {
+        width: 200%;
+        height: 100%;
+        margin-left: -50%;
+        background-size: cover;
+        background-position: center;
+        transform: skewX(12deg) scale(1.1);
+        filter: grayscale(10%) brightness(0.7) contrast(1.1);
+        transition:
+          transform 0.8s ease,
+          filter 0.5s ease;
+      }
+      .diagonal-strip:hover .strip-image {
+        transform: skewX(12deg) scale(1.2);
+        filter: grayscale(0%) brightness(0.9) contrast(1);
+      }
+      .diagonal-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          135deg,
+          rgba(10, 25, 60, 0.85) 0%,
+          rgba(26, 67, 153, 0.5) 50%,
+          rgba(10, 25, 60, 0.85) 100%
+        );
+        pointer-events: none;
+        z-index: 1;
+      }
+      @media (max-width: 768px) {
+        .hero-diagonal-bg {
+          flex-direction: column;
+          left: 0;
+          width: 100%;
+          transform: none;
+        }
+        .diagonal-strip {
+          transform: skewY(-5deg) scaleY(1.2);
+          border-right: none;
+          border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+          width: 100%;
+        }
+        .strip-image {
+          width: 100%;
+          margin-left: 0;
+          transform: skewY(5deg) scale(1.2);
+          min-height: 120%;
+        }
+        .diagonal-strip:hover {
+          flex: 2;
+        }
+      }
+      .hero-portada::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background:
+          radial-gradient(
+            circle at 20% 50%,
+            rgba(255, 255, 255, 0.1) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            circle at 80% 80%,
+            rgba(255, 255, 255, 0.08) 0%,
+            transparent 50%
+          );
+        pointer-events: none;
+      }
+      .hero-portada::after {
+        content: "";
+        position: absolute;
+        width: 600px;
+        height: 600px;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 50%;
+        top: -200px;
+        right: -200px;
+        animation: float 20s ease-in-out infinite;
+      }
+      @keyframes float {
+        0%,
+        100% {
+          transform: translate(0, 0) scale(1);
+        }
+        50% {
+          transform: translate(-50px, 50px) scale(1.1);
+        }
+      }
+      .hero-container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 80px 40px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+        align-items: center;
+        position: relative;
+        z-index: 1;
+      }
+      .hero-content {
+        color: #ffffff;
+        animation: slideInLeft 1s ease-out;
+      }
+      @keyframes slideInLeft {
+        from {
+          opacity: 0;
+          transform: translateX(-60px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        padding: 10px 20px;
+        border-radius: 50px;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        margin-bottom: 24px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+      .hero-badge-icon {
+        width: 20px;
+        height: 20px;
+        background: linear-gradient(135deg, #d4af37 0%, #f4d976 100%);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 12px;
+      }
+      .hero-title {
+        font-size: 64px;
+        font-weight: 800;
+        line-height: 1.1;
+        margin-bottom: 24px;
+        text-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+      }
+      .hero-title-highlight {
+        background: linear-gradient(135deg, #ffffff 0%, #e8f0ff 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        display: inline-block;
+      }
+      .hero-description {
+        font-size: 20px;
+        line-height: 1.7;
+        margin-bottom: 32px;
+        color: rgba(255, 255, 255, 0.95);
+        max-width: 580px;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+      .hero-features {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-bottom: 40px;
+      }
+      .hero-feature-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 16px;
+        font-weight: 500;
+      }
+      .hero-feature-icon {
+        width: 24px;
+        height: 24px;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+      .hero-feature-icon svg {
+        width: 14px;
+        height: 14px;
+        stroke: #ffffff;
+        stroke-width: 3;
+        fill: none;
+      }
+      .hero-cta-group {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      .hero-cta-primary {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        background: #ffffff;
+        color: #467ff7;
+        font-size: 18px;
+        font-weight: 700;
+        padding: 18px 40px;
+        border-radius: 50px;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        border: none;
+        cursor: pointer;
+        position: relative;
+        overflow: hidden;
+      }
+      .hero-cta-primary::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(70, 127, 247, 0.1),
+          transparent
+        );
+        transition: left 0.5s ease;
+      }
+      .hero-cta-primary:hover::before {
+        left: 100%;
+      }
+      .hero-cta-primary:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+      }
+      .hero-cta-primary svg {
+        width: 20px;
+        height: 20px;
+        stroke: currentColor;
+        stroke-width: 2.5;
+        fill: none;
+        transition: transform 0.3s ease;
+      }
+      .hero-cta-primary:hover svg {
+        transform: translateX(4px);
+      }
+      .hero-cta-secondary {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: transparent;
+        color: #ffffff;
+        font-size: 18px;
+        font-weight: 600;
+        padding: 18px 32px;
+        border-radius: 50px;
+        text-decoration: none;
+        border: 2px solid rgba(255, 255, 255, 0.3);
+        transition: all 0.3s ease;
+        backdrop-filter: blur(10px);
+      }
+      .hero-cta-secondary:hover {
+        background: rgba(255, 255, 255, 0.1);
+        border-color: rgba(255, 255, 255, 0.5);
+        transform: translateY(-3px);
+      }
+      .hero-cta-secondary svg {
+        width: 20px;
+        height: 20px;
+        stroke: currentColor;
+        stroke-width: 2.5;
+        fill: none;
+      }
+      .hero-image-container {
+        position: relative;
+        animation: slideInRight 1s ease-out;
+        min-height: 500px;
+        contain: layout paint;
+      }
+      @keyframes slideInRight {
+        from {
+          opacity: 0;
+          transform: translateX(60px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+      .hero-image-wrapper {
+        position: relative;
+        z-index: 2;
+      }
+      .hero-image-wrapper::before {
+        content: "";
+        position: absolute;
+        top: -30px;
+        right: -30px;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.15) 0%,
+          rgba(255, 255, 255, 0.05) 100%
+        );
+        border-radius: 30px;
+        z-index: -1;
+      }
+      .hero-image-wrapper img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 30px;
+        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+      }
+      .hero-stats {
+        position: absolute;
+        bottom: 40px;
+        left: -40px;
+        background: #ffffff;
+        padding: 24px 32px;
+        border-radius: 20px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+        z-index: 3;
+        animation: fadeInUp 1s ease-out 0.5s both;
+      }
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .hero-stats-number {
+        font-size: 42px;
+        font-weight: 800;
+        color: #467ff7;
+        line-height: 1;
+        margin-bottom: 4px;
+      }
+      .hero-stats-label {
+        font-size: 14px;
+        color: #666;
+        font-weight: 600;
+      }
+      .hero-trust-badge {
+        position: absolute;
+        top: 40px;
+        right: -20px;
+        background: linear-gradient(135deg, #d4af37 0%, #f4d976 100%);
+        padding: 16px 24px;
+        border-radius: 50px;
+        box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+        z-index: 3;
+        animation: fadeInUp 1s ease-out 0.7s both;
+      }
+      .hero-trust-badge-text {
+        font-size: 14px;
+        font-weight: 700;
+        color: #ffffff;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .hero-trust-badge-text svg {
+        width: 18px;
+        height: 18px;
+        fill: #ffffff;
+      }
+      @media (max-width: 1200px) {
+        .hero-container {
+          gap: 60px;
+          padding: 60px 30px;
+        }
+        .hero-title {
+          font-size: 52px;
+        }
+      }
+      @media (max-width: 968px) {
+        .hero-container {
+          grid-template-columns: 1fr;
+          gap: 50px;
+          text-align: center;
+        }
+        .hero-content {
+          order: 2;
+        }
+        .hero-image-container {
+          order: 1;
+        }
+        .hero-description {
+          margin-left: auto;
+          margin-right: auto;
+        }
+        .hero-features {
+          justify-content: center;
+        }
+        .hero-cta-group {
+          justify-content: center;
+        }
+        .hero-stats {
+          left: 50%;
+          transform: translateX(-50%);
+          bottom: -30px;
+        }
+        .hero-trust-badge {
+          right: 50%;
+          transform: translateX(50%);
+          top: -20px;
+        }
+      }
+      @media (max-width: 640px) {
+        .hero-portada {
+          min-height: auto;
+        }
+        .hero-container {
+          padding: 40px 20px;
+          gap: 40px;
+        }
+        .hero-title {
+          font-size: 36px;
+        }
+        .hero-description {
+          font-size: 18px;
+        }
+        .hero-cta-group {
+          flex-direction: column;
+          width: 100%;
+        }
+        .hero-cta-primary,
+        .hero-cta-secondary {
+          width: 100%;
+          justify-content: center;
+        }
+        .hero-image-wrapper::before {
+          top: -15px;
+          right: -15px;
+        }
+        .hero-stats {
+          position: relative;
+          left: 0;
+          transform: none;
+          bottom: 0;
+          margin-top: 20px;
+        }
+        .hero-trust-badge {
+          position: relative;
+          right: 0;
+          transform: none;
+          top: 0;
+          margin-bottom: 20px;
+          display: inline-block;
+        }
+        .hero-image-container {
+          min-height: auto;
+        }
+      }
+
+      .testimonios-section {
+        padding: 80px 0 !important;
+        background: #1a4399;
+      }
+      .testimonios-container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      .testimonios-header {
+        text-align: center;
+        margin-bottom: 50px;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .testimonios-subtitle {
+        display: block;
+        font-size: 14px;
+        font-weight: 700;
+        color: #ffffff;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        margin-bottom: 12px;
+      }
+      .testimonios-title {
+        font-size: 42px;
+        font-weight: 800;
+        color: #ffffff;
+        margin-bottom: 16px;
+        line-height: 1.2;
+      }
+      .testimonios-description {
+        font-size: 18px;
+        color: rgba(255, 255, 255, 0.9);
+        line-height: 1.6;
+        max-width: 700px;
+        margin: 0 auto;
+      }
+      .testimonios-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+        margin-top: 40px;
+      }
+      .testimonio-card {
+        background: #ffffff;
+        padding: 12px 14px !important;
+        border-radius: 10px;
+        border: 1px solid #f0f0f0;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: flex-start !important;
+        text-align: left !important;
+        min-height: auto !important;
+        transition: all 0.3s ease;
+      }
+      .testimonio-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(70, 127, 247, 0.05);
+      }
+      .testimonio-content {
+        width: 100%;
+        margin-bottom: 6px;
+      }
+      .testimonio-rating {
+        display: flex;
+        gap: 1px;
+        margin-bottom: 4px;
+      }
+      .testimonio-rating svg {
+        width: 11px;
+        height: 11px;
+        fill: #fbbf24;
+      }
+      .testimonio-text {
+        font-size: 13px !important;
+        line-height: 1.3 !important;
+        margin-bottom: 0px !important;
+        color: #374151 !important;
+        font-weight: 400;
+        font-style: italic;
+      }
+      .testimonio-author {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        justify-content: flex-start !important;
+        border-top: 1px solid #f9fafb;
+        padding-top: 6px;
+        margin-top: auto;
+      }
+      .testimonio-author-avatar {
+        width: 24px !important;
+        height: 24px !important;
+        font-size: 9px !important;
+        background: linear-gradient(135deg, #467ff7 0%, #1a4399 100%);
+      }
+      .testimonio-author-name {
+        font-size: 11.5px !important;
+        font-weight: 700;
+        line-height: 1.1;
+        color: #111827;
+      }
+      .testimonio-author-procedure {
+        font-size: 9.5px !important;
+        color: #4b5563;
+        line-height: 1;
+      }
+      @media (max-width: 1200px) {
+        .testimonios-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 640px) {
+        .testimonios-section {
+          padding: 30px 0 !important;
+        }
+        .testimonios-grid {
+          grid-template-columns: 1fr;
+          gap: 8px;
+        }
+        .testimonios-title {
+          font-size: 32px;
+        }
+        .testimonios-subtitle {
+          font-size: 13px;
+        }
+        .testimonios-description {
+          font-size: 16px;
+        }
+      }
+    </style>
+    <link
+      rel="preload"
+      as="style"
+      href="css/non-critical.min.940e7a71.css"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      "
+    />
+    <noscript
+      ><link rel="stylesheet" href="css/non-critical.min.940e7a71.css"
+    /></noscript>
   </head>
   <body>
     <!-- Header/Menu Component -->
@@ -352,7 +1346,7 @@
                     class="servicio-cta"
                     aria-label="Más información"
                   >
-                    <span>Más Información</span>
+                    <span>Más información sobre Rinoplastia</span>
                     <svg viewBox="0 0 24 24">
                       <line x1="5" y1="12" x2="19" y2="12"></line>
                       <polyline points="12 5 19 12 12 19"></polyline>
@@ -385,7 +1379,7 @@
                     class="servicio-cta"
                     aria-label="Más información"
                   >
-                    <span>Más Información</span>
+                    <span>Más información sobre Aumento de Senos</span>
                     <svg viewBox="0 0 24 24">
                       <line x1="5" y1="12" x2="19" y2="12"></line>
                       <polyline points="12 5 19 12 12 19"></polyline>
@@ -418,7 +1412,7 @@
                     class="servicio-cta"
                     aria-label="Más información"
                   >
-                    <span>Más Información</span>
+                    <span>Más información sobre Lipo Abdominoplastia</span>
                     <svg viewBox="0 0 24 24">
                       <line x1="5" y1="12" x2="19" y2="12"></line>
                       <polyline points="12 5 19 12 12 19"></polyline>
@@ -451,7 +1445,7 @@
                     class="servicio-cta"
                     aria-label="Más información"
                   >
-                    <span>Más Información</span>
+                    <span>Más información sobre Mini Lipo láser</span>
                     <svg viewBox="0 0 24 24">
                       <line x1="5" y1="12" x2="19" y2="12"></line>
                       <polyline points="12 5 19 12 12 19"></polyline>
@@ -483,7 +1477,7 @@
                     class="servicio-cta"
                     aria-label="Más información"
                   >
-                    <span>Más Información</span>
+                    <span>Más información sobre Implante Capilar</span>
                     <svg viewBox="0 0 24 24">
                       <line x1="5" y1="12" x2="19" y2="12"></line>
                       <polyline points="12 5 19 12 12 19"></polyline>
@@ -515,7 +1509,7 @@
                     class="servicio-cta"
                     aria-label="Más información"
                   >
-                    <span>Más Información</span>
+                    <span>Más información sobre Perfilamiento Facial</span>
                     <svg viewBox="0 0 24 24">
                       <line x1="5" y1="12" x2="19" y2="12"></line>
                       <polyline points="12 5 19 12 12 19"></polyline>
@@ -552,7 +1546,7 @@
                     class="servicio-cta"
                     aria-label="Más información sobre Cámara Hiperbárica"
                   >
-                    <span>Más Información</span>
+                    <span>Más información sobre Cámara Hiperbárica</span>
                     <svg viewBox="0 0 24 24">
                       <line x1="5" y1="12" x2="19" y2="12"></line>
                       <polyline points="12 5 19 12 12 19"></polyline>
@@ -565,12 +1559,18 @@
               <article class="servicio-card">
                 <div class="servicio-image-wrapper">
                   <img
-                    src="https://images.unsplash.com/photo-1512678080530-7760d81faba6?auto=format&fit=crop&w=1000&q=80"
+                    src="images/casa-recuperacion.webp"
+                    srcset="
+                      images/casa-recuperacion-600.webp  600w,
+                      images/casa-recuperacion.webp     1000w
+                    "
+                    sizes="(max-width: 640px) 600px, 1000px"
                     alt="Casa de Recuperación"
                     class="servicio-image"
                     width="1000"
                     height="667"
                     loading="lazy"
+                    decoding="async"
                     onerror="
                       this.src =
                         'https://placehold.co/600x400/fff0f5/d84575?text=Casa+Recuperacion'
@@ -588,7 +1588,7 @@
                     class="servicio-cta"
                     aria-label="Más información sobre Casa de Recuperación"
                   >
-                    <span>Más Información</span>
+                    <span>Más información sobre Casa de Recuperación</span>
                     <svg viewBox="0 0 24 24">
                       <line x1="5" y1="12" x2="19" y2="12"></line>
                       <polyline points="12 5 19 12 12 19"></polyline>
@@ -645,11 +1645,17 @@
         <div class="cirugia-content">
           <div class="cirugia-doctor">
             <img
-              src="images/INICIO-banner-doctor.png"
+              src="images/INICIO-banner-doctor.webp"
+              srcset="
+                images/INICIO-banner-doctor-400.webp 400w,
+                images/INICIO-banner-doctor.webp     673w
+              "
+              sizes="(max-width: 640px) 400px, 673px"
               alt="Dr. Especialista en Cirugía Plástica, Estética y Reconstructiva en Ecuador con amplia trayectoria y certificaciones"
               width="673"
               height="688"
               loading="lazy"
+              decoding="async"
             />
             <div
               class="experience-badge"
@@ -755,103 +1761,368 @@
           </p>
         </header>
 
-        <div class="testimonios-slider-wrapper">
-          <div class="testimonios-slider">
-            <div class="testimonios-track" id="testimoniosTrack">
-              <!-- Testimonio 1 -->
-              <div class="testimonio-slide">
-                <article class="testimonio-card">
-                  <div class="testimonio-video-container">
-                    <iframe
-                      class="testimonio-video"
-                      src="https://www.instagram.com/reel/DMqShnnta_S/embed"
-                      frameborder="0"
-                      allowfullscreen
-                    ></iframe>
-                  </div>
-                  <div class="testimonio-content">
-                    <blockquote class="testimonio-text">
-                      "Estoy increíblemente feliz con los resultados de mi
-                      rinoplastia. El Dr. fue muy profesional, me explicó todo
-                      el proceso y el resultado es exactamente lo que esperaba.
-                      Mi autoestima ha mejorado muchísimo. ¡100% recomendado!"
-                    </blockquote>
-                    <div class="testimonio-author">
-                      <div class="testimonio-author-avatar">MG</div>
-                      <div class="testimonio-author-info">
-                        <div class="testimonio-author-name">María González</div>
-                        <div class="testimonio-author-procedure">
-                          Rinoplastia - Enero 2025
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </article>
+        <div class="testimonios-grid">
+          <!-- Testimonio 1 -->
+          <article class="testimonio-card">
+            <div class="testimonio-content">
+              <div class="testimonio-rating">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
               </div>
-
-              <!-- Testimonio 2 -->
-              <div class="testimonio-slide">
-                <article class="testimonio-card">
-                  <div class="testimonio-video-container">
-                    <iframe
-                      class="testimonio-video"
-                      src="https://www.instagram.com/reel/DPEwmwrEX_y/embed"
-                      frameborder="0"
-                      allowfullscreen
-                    ></iframe>
-                  </div>
-                  <div class="testimonio-content">
-                    <blockquote class="testimonio-text">
-                      "Reducción de Peso SIN CIRUGÍA: una nueva alternativa para
-                      lucir como siempre has deseado. Gracias a Sofía Méndez por
-                      confiar en nosotros."
-                    </blockquote>
-                    <div class="testimonio-author">
-                      <div class="testimonio-author-avatar">SM</div>
-                      <div class="testimonio-author-info">
-                        <div class="testimonio-author-name">Sofía Méndez</div>
-                        <div class="testimonio-author-procedure">
-                          Reducción de Peso - Marzo 2025
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </article>
-              </div>
-
-              <!-- Testimonio 3 -->
-              <div class="testimonio-slide">
-                <article class="testimonio-card">
-                  <div class="testimonio-video-container">
-                    <iframe
-                      class="testimonio-video"
-                      src="https://www.instagram.com/reel/DHTmsYSxO7s/embed"
-                      frameborder="0"
-                      allowfullscreen
-                    ></iframe>
-                  </div>
-                  <div class="testimonio-content">
-                    <blockquote class="testimonio-text">
-                      "Mi lipoescultura superó todas mis expectativas. El doctor
-                      es un verdadero artista. Los resultados son naturales y mi
-                      figura luce espectacular."
-                    </blockquote>
-                    <div class="testimonio-author">
-                      <div class="testimonio-author-avatar">AL</div>
-                      <div class="testimonio-author-info">
-                        <div class="testimonio-author-name">Andrea López</div>
-                        <div class="testimonio-author-procedure">
-                          Lipoescultura - Noviembre 2024
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </article>
+              <blockquote class="testimonio-text">
+                "Excelente atención y resultados muy naturales en mi
+                rinoplastia. ¡Muy profesional!"
+              </blockquote>
+            </div>
+            <div class="testimonio-author">
+              <div class="testimonio-author-avatar">MJ</div>
+              <div class="testimonio-author-info">
+                <div class="testimonio-author-name">
+                  María José Villavicencio
+                </div>
+                <div class="testimonio-author-procedure">
+                  Rinoplastia Ultrasónica
+                </div>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="slider-dots" id="sliderDots"></div>
+          <!-- Testimonio 2 -->
+          <article class="testimonio-card">
+            <div class="testimonio-content">
+              <div class="testimonio-rating">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+              </div>
+              <blockquote class="testimonio-text">
+                "Increíble cambio con mi implante capilar. Profesionales de
+                verdad."
+              </blockquote>
+            </div>
+            <div class="testimonio-author">
+              <div class="testimonio-author-avatar">CD</div>
+              <div class="testimonio-author-info">
+                <div class="testimonio-author-name">Carlos Delgado</div>
+                <div class="testimonio-author-procedure">Implante Capilar</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonio 3 -->
+          <article class="testimonio-card">
+            <div class="testimonio-content">
+              <div class="testimonio-rating">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+              </div>
+              <blockquote class="testimonio-text">
+                "La lipoescultura cambió mi vida. Recuperé la confianza por
+                completo."
+              </blockquote>
+            </div>
+            <div class="testimonio-author">
+              <div class="testimonio-author-avatar">LE</div>
+              <div class="testimonio-author-info">
+                <div class="testimonio-author-name">Lucía Espinoza</div>
+                <div class="testimonio-author-procedure">
+                  Lipoescultura Láser
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonio 4 -->
+          <article class="testimonio-card">
+            <div class="testimonio-content">
+              <div class="testimonio-rating">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+              </div>
+              <blockquote class="testimonio-text">
+                "La cámara hiperbárica fue clave en mi recuperación acelerada."
+              </blockquote>
+            </div>
+            <div class="testimonio-author">
+              <div class="testimonio-author-avatar">FC</div>
+              <div class="testimonio-author-info">
+                <div class="testimonio-author-name">Fernando Cevallos</div>
+                <div class="testimonio-author-procedure">
+                  Cámara Hiperbárica
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonio 5 -->
+          <article class="testimonio-card">
+            <div class="testimonio-content">
+              <div class="testimonio-rating">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+              </div>
+              <blockquote class="testimonio-text">
+                "La casa de recuperación es un 10/10 en comodidad y cuidado."
+              </blockquote>
+            </div>
+            <div class="testimonio-author">
+              <div class="testimonio-author-avatar">GM</div>
+              <div class="testimonio-author-info">
+                <div class="testimonio-author-name">Gabriela Morocho</div>
+                <div class="testimonio-author-procedure">
+                  Casa de Recuperación
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonio 6 -->
+          <article class="testimonio-card">
+            <div class="testimonio-content">
+              <div class="testimonio-rating">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+              </div>
+              <blockquote class="testimonio-text">
+                "Perfilamiento facial con resultados visibles muy rápido.
+                ¡Feliz!"
+              </blockquote>
+            </div>
+            <div class="testimonio-author">
+              <div class="testimonio-author-avatar">XO</div>
+              <div class="testimonio-author-info">
+                <div class="testimonio-author-name">Xavier Ortiz</div>
+                <div class="testimonio-author-procedure">
+                  Perfilamiento Facial
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonio 7 -->
+          <article class="testimonio-card">
+            <div class="testimonio-content">
+              <div class="testimonio-rating">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+              </div>
+              <blockquote class="testimonio-text">
+                "Aumento de senos con resultados armoniosos y naturales."
+              </blockquote>
+            </div>
+            <div class="testimonio-author">
+              <div class="testimonio-author-avatar">PR</div>
+              <div class="testimonio-author-info">
+                <div class="testimonio-author-name">Paola Romero</div>
+                <div class="testimonio-author-procedure">Aumento de Senos</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonio 8 -->
+          <article class="testimonio-card">
+            <div class="testimonio-content">
+              <div class="testimonio-rating">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  ></path>
+                </svg>
+              </div>
+              <blockquote class="testimonio-text">
+                "Atención de primera clase y resultados muy seguros. ¡Gracias!"
+              </blockquote>
+            </div>
+            <div class="testimonio-author">
+              <div class="testimonio-author-avatar">DS</div>
+              <div class="testimonio-author-info">
+                <div class="testimonio-author-name">Diego Solís</div>
+                <div class="testimonio-author-procedure">
+                  Varios Procedimientos
+                </div>
+              </div>
+            </div>
+          </article>
         </div>
 
         <div class="testimonios-social-proof">
@@ -1513,9 +2784,6 @@
         </div>
       </div>
     </div>
-
-    <script src="js/menu.js"></script>
-    <script src="js/index.js"></script>
-    <script src="js/modal.js"></script>
+    <script src="js/main.min.20f688f6.js" defer></script>
   </body>
 </html>

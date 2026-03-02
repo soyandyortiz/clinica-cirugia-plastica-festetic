@@ -1,0 +1,23 @@
+# Nginx Cache Configuration
+
+location ~* \.([a-f0-9]{8})\.(css|js)$ {
+    expires 1y;
+    add_header Cache-Control "public, max-age=31536000, immutable";
+}
+
+location ~* \.(ico|pdf|flv|jpg|jpeg|png|gif|webp|svg|swf)$ {
+    expires 1y;
+    add_header Cache-Control "public, max-age=31536000, immutable";
+}
+
+location ~* \.(css|js)$ {
+    # Fallback for unhashed files
+    expires 1M;
+    add_header Cache-Control "public, max-age=2592000";
+}
+
+location ~* \.(html|htm)$ {
+    add_header Cache-Control "no-cache, no-store, must-revalidate";
+    add_header Pragma "no-cache";
+    expires 0;
+}
